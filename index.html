@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUXE — Mode & Accessoires</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">
+        <span class="logo-mark"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-stars" viewBox="0 0 16 16">
+  <path d="M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.828l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387A1.73 1.73 0 0 0 4.593 5.69l-.387 1.162a.217.217 0 0 1-.412 0L3.407 5.69A1.73 1.73 0 0 0 2.31 4.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387A1.73 1.73 0 0 0 3.407 2.31zM10.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732L9.1 2.137a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z"/>
+</svg></span>
+        <span class="logo-text">LUXE</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link">Accueil</a></li>
+          <li><a href="#products" class="nav__link">Boutique</a></li>
+          <li><a href="#" class="nav__link">Collections</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn-icon" id="theme-toggle" aria-label="Changer le thème">
+          <span class="icon-sun"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-brightness-high-fill" viewBox="0 0 16 16">
+  <path d="M12 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/>
+</svg></span>
+          <span class="icon-moon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-moon-fill" viewBox="0 0 16 16">
+  <path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278"/>
+</svg></span>
+        </button>
+        <button class="btn-icon btn-cart" id="cart-btn" aria-label="Voir le panier">
+          <span>🛒</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="btn-burger" id="burger" aria-label="Menu mobile">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">L'Élégance au Quotidien</h1>
+        <p class="hero__subtitle">Découvrez notre sélection exclusive de chaussures, montres et accessoires de créateurs de mode mondiale.</p>
+        <a href="#products" class="btn btn--primary">Explorer la collection</a>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Nos Articles</h2>
+          
+          <div class="toolbar">
+            <div class="toolbar__inner">
+              <div class="search-box">
+                <input type="text" id="search-input" placeholder="Rechercher..." />
+              </div>
+              <div class="filters" id="filters-container">
+                <button class="filter-btn active" data-filter="all">Tout</button>
+                <button class="filter-btn" data-filter="chaussures">Chaussures</button>
+                <button class="filter-btn" data-filter="montres">Montres</button>
+                <button class="filter-btn" data-filter="vetements">Vêtements</button>
+                <button class="filter-btn" data-filter="accessoires">Accessoires</button>
+              </div>
+              <select class="sort-select sort-btn" id="sort-select" >
+                <option value="default">Trier par</option>
+                <option value="price-asc">Prix croissant</option>
+                <option value="price-desc">Prix décroissant</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="products-grid" id="products-grid">
+          </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__brand">
+        <div class="footer__logo">LUXE</div>
+        <p>Une curation d'objets d'exception pour un style de vie raffiné.</p>
+      </div>
+
+      <nav class="footer__nav">
+        <div class="footer__col">
+          <h3 class="footer__col-title">Boutique</h3>
+          <ul>
+            <li><a href="#products" data-filter="all">Tout</a></li>
+            <li><a href="#products" data-filter="chaussures">Chaussures</a></li>
+            <li><a href="#products" data-filter="montres">Montres</a></li>
+            <li><a href="#products" data-filter="vetements">Vêtements</a></li>
+            <li><a href="#products" data-filter="accessoires">Accessoires</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="modal" id="product-modal">
+    <div class="modal__overlay" onclick="closeModal()"></div>
+    <div class="modal__container">
+      <button class="modal__close" onclick="closeModal()">*</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <div class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-sidebar__header">
+      <h3>Mon Panier</h3>
+      <button onclick="toggleCart()">Fermer</button>
+    </div>
+    <div class="cart-sidebar__content" id="cart-items-list"></div>
+    <div class="cart-sidebar__footer">
+      <div class="cart-total">Total: <span id="cart-total-price">0CFA</span></div>
+      <button class="btn btn--primary" style="width:100%">Commander</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
