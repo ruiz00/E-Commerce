@@ -265,17 +265,31 @@ function openModal(id) {
     const content = document.getElementById('modal-content');
 
     content.innerHTML = `
-        <div style="display:grid; grid-template-columns: 1fr 1.5fr; gap: 2rem;">
-            <div style="font-size: 5rem; text-align:center; background: #f3f1ed; padding: 2rem;">${p.image}</div>
-            <div>
-                <h2>${p.name}</h2>
-                <p style="color:var(--accent); font-weight:bold;">${p.price} CFA</p>
-                <p>${p.desc}</p>
-                <button class="btn btn--primary" onclick="addToCart(${p.id}); closeModal()">Ajouter au panier</button>
-            </div>
+    <div class="modal__body">
+      <div class="modal__img-container">
+        <img src="${p.image}" alt="${p.name}" class="modal__img">
+      </div>
+      <div class="modal__info">
+        <span class="modal__cat">${getCategoryLabel(p.category)}</span>
+        <h2 class="modal__title">${p.name}</h2>
+        <p class="modal__price">${p.price}€</p>
+        
+        <div class="modal__description">
+          <h3>Description</h3>
+          <p>${p.desc}</p>
         </div>
-    `;
-    modal.classList.add('open');
+
+        <div class="modal__actions">
+          <button class="btn btn--primary" onclick="addToCart(${p.id}); closeModal()">
+            Ajouter au panier
+          </button>
+        </div>
+      </div>
+    </div>
+  `;
+
+  modal.classList.add("open");
+  document.body.style.overflow = "hidden";
 }
 
 function closeModal() {
