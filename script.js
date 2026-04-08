@@ -243,7 +243,7 @@ function updateCartUI() {
                     <button onclick="updateQuantity(${item.id}, -1)">-</button>
                     ${item.quantity}
                     <button onclick="updateQuantity(${item.id}, 1)">+</button>
-                    <span>${item.price * item.quantity}€</span>
+                    <span>${item.price * item.quantity} CFA</span>
                 </div>
             </div>
         `;
@@ -260,38 +260,33 @@ function toggleCart() {
 //    6. MODAL ce qui est afficher quand on click sur un produit
   
 function openModal(id) {
-    const p = PRODUCTS.find(x => x.id === id);
-    const modal = document.getElementById('product-modal');
-    const content = document.getElementById('modal-content');
+  const p = PRODUCTS.find(x => x.id === id);
+  const modal = document.getElementById('product-modal');
+  const content = document.getElementById('modal-content');
 
-    content.innerHTML = `
+  if (!p) return;
+
+  // Injection du contenu
+  content.innerHTML = `
     <div class="modal__body">
-      <div class="modal__img-container">
-        <img src="${p.image}" alt="${p.name}" class="modal__img">
-      </div>
-      <div class="modal__info">
-        <span class="modal__cat">${getCategoryLabel(p.category)}</span>
-        <h2 class="modal__title">${p.name}</h2>
-        <p class="modal__price">${p.price}€</p>
-        
-        <div class="modal__description">
-          <h3>Description</h3>
-          <p>${p.desc}</p>
-        </div>
-
-        <div class="modal__actions">
-          <button class="btn btn--primary" onclick="addToCart(${p.id}); closeModal()">
-            Ajouter au panier
-          </button>
-        </div>
-      </div>
+       <div class="modal__img-container">
+          <img src="${p.image}" alt="${p.name}" style="width:100%; height:auto; display:block;">
+       </div>
+       <div class="modal__info">
+          <h2>${p.name}</h2>
+          <p class="price">${p.price} CFA</p>
+          <p class="description">${p.desc}</p>
+          <button class="btn btn--primary" onclick="addToCart(${p.id})">Ajouter au panier</button>
+       </div>
     </div>
   `;
 
-  modal.classList.add("open");
-  document.body.style.overflow = "hidden";
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden'; 
 }
 
 function closeModal() {
-    document.getElementById('product-modal').classList.remove('open');
+  const modal = document.getElementById('product-modal');
+  modal.classList.remove('open');
+  document.body.style.overflow = ''; 
 }
